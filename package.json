@@ -1,0 +1,44 @@
+{
+  "name": "clipboard-mcp",
+  "version": "0.1.0",
+  "description": "A local clipboard for your AI agent. Read, write and search clipboard history over MCP.",
+  "type": "module",
+  "bin": {
+    "clipboard-mcp": "bin/clipboard-mcp.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Olivia-y-l/clipboard-mcp.git"
+  },
+  "homepage": "https://github.com/Olivia-y-l/clipboard-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/Olivia-y-l/clipboard-mcp/issues"
+  },
+  "scripts": {
+    "start": "node bin/clipboard-mcp.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "clipboard",
+    "model-context-protocol",
+    "ai",
+    "history"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "clipboardy": "^4.0.0",
+    "zod": "^4.6.7"
+  }
+}
