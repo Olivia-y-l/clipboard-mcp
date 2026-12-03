@@ -6,6 +6,10 @@ An MCP server that gives any local agent five tools: read the clipboard, write t
 
 ![clipboard-mcp overview](docs/demo.svg)
 
+![clipboard-mcp landing page](docs/landing.png)
+
+The technical landing page is `index.html`: local data flow, MCP configuration, privacy model and quick-start steps.
+
 ## Why
 
 The clipboard is where the interesting context lives: the stack trace you copied, the URL from a ticket, a JSON payload, a SQL query. You paste it into the chat anyway — but often you say "look at what I copied" and the agent has nothing.

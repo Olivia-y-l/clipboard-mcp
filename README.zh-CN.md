@@ -6,6 +6,10 @@
 
 ![clipboard-mcp 结构图](docs/demo.svg)
 
+![clipboard-mcp 展示页](docs/landing.png)
+
+技术展示页在 `index.html`，包含本地数据流、MCP 配置、隐私机制和快速接入步骤。
+
 ## 为什么做这个
 
 剪贴板里放的都是有用的上下文：刚复制的报错堆栈、工单里的 URL、一段 JSON、一条 SQL。你本来也要粘贴进对话，但经常只会说一句“看我刚复制的”，而 agent 什么也看不到。
